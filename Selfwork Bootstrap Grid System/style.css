@@ -1,0 +1,386 @@
+/* navbar */
+
+
+.nav {
+  height: 12vh;
+}
+
+
+
+.navigator {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.logo img {
+  max-width: 60%;
+
+}
+
+.navigator a {
+  text-decoration: none;
+  color: black;
+  margin: 3px;
+  width: 15%;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  display: flex;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 0 10px;
+  align-items: center;
+  transition: .4s;
+
+}
+
+a.link:hover {
+
+  background-color: black;
+  color: white;
+  height: 80%;
+
+
+
+}
+
+a.link:hover .icon {
+  display: none;
+
+}
+
+
+.icon {
+  width: 50px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.head {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+
+}
+
+
+h1 {
+
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-size: 100px;
+}
+
+
+
+
+
+.head img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+
+}
+
+.image1 {
+  z-index: 1;
+}
+
+
+
+
+
+
+
+
+div.film1 {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 0;
+  max-height: auto;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.link_film {
+  width: 100%;
+  height: 60%;
+  display: flex;
+  justify-content: center;
+}
+
+.film1 img {
+  width: 80%;
+  border-radius: 20px;
+  transition: .4s;
+
+}
+
+.film1 img:hover {
+  transform: scale(1.01);
+
+
+}
+
+
+
+.titolofilm {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  margin-top: 2%;
+  width: 90%;
+  text-align: center;
+  transition: .5s;
+
+}
+
+.titolofilm h2 {
+  background-color: black;
+  border-radius: 20px 20px 0 0;
+  font-size: 40px;
+  margin: 0;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: white;
+
+
+}
+
+.titolofilm h4 {
+  background-color: black;
+  color: grey;
+  border-radius: 0px 0px 20px 20px;
+  margin: -5px 0;
+  margin-bottom: 2%;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-size: 15px;
+
+
+
+}
+
+
+.descr {
+  margin-top: %;
+  padding: 10px;
+  width: 90%;
+  text-align: justify;
+
+}
+
+.tasto {
+  width: 50px;
+  height: 50px;
+  position: fixed;
+  bottom: 1%;
+  right: 1%;
+  z-index: 200;
+
+
+}
+
+.icon_button {
+  animation-name: su;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+.icon_button:hover {
+  animation-play-state: paused;
+}
+
+
+@keyframes su {
+  0% {
+    transform: translateY(20px) scale(1);
+  }
+
+  50% {
+    transform: translateY(-15px) scale(1.2);
+  }
+
+  100% {
+    transform: translateY(20px) scale(1);
+  }
+
+}
+
+.contatti {
+  background: linear-gradient(0deg, #254125, #111111);
+  border-radius: 20px;
+}
+
+
+.col-12 {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 5px;
+}
+
+.col11 span {
+  font-size: 30px;
+  color: white;
+
+}
+
+.col-12 .input {
+  width: 30%;
+  margin: 5px;
+}
+
+input::placeholder {
+  text-align: center;
+}
+
+
+.foot {
+  background-color: black;
+  height: auto;
+  margin-top: 5px;
+  border-radius: 0 0 10px 10px;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.foot div {
+  margin: px;
+}
+
+
+.info3 {
+  display: flex;
+  justify-content: center;
+
+  margin: 10px 0 20px;
+}
+
+.social {
+  margin: 0 20px;
+}
+
+.icon-social {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  color: white;
+  transition: .4s;
+}
+
+.icon-social:hover {
+  transform: scale(1.1) rotateY(360deg);
+}
+
+
+
+.modal-footer {
+
+  display: flex;
+  justify-content: center;
+}
+
+
+#staticBackdrop {
+  background-color: rgba(0, 0, 0, .7);
+  backdrop-filter: blur(12px);
+}
+
+@media screen and (max-width: 1000px) {
+
+  .navigator a {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+
+  .icon {
+    width: 40px;
+  }
+
+  nav .col1,
+  .col3 {
+    display: none !important;
+  }
+
+  .image2 {
+    z-index: 2;
+  }
+
+  .col-4.film {
+    flex: 100%;
+    width: 100%;
+  }
+
+
+
+
+
+  .tasto {
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    bottom: 1%;
+    right: 1%;
+  }
+
+
+  div.film1 {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: px 0;
+    max-height: auto;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 10px 0;
+  }
+
+  .col-12 .input {
+    width: 50%;
+    margin: 5px;
+  }
+
+
+}
